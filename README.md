@@ -1,4 +1,4 @@
-# monte-carlo
+# MazeZero
 
 A small AlphaZero-style learner built from scratch: a Monte Carlo Tree Search (MCTS)
 guided by a policy/value neural network, trained by self-play on a 4x4 maze.
